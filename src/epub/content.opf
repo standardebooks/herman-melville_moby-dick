@@ -39,30 +39,30 @@
 		<meta property="file-as" refines="#fulltitle">Moby Dick</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Whaling--Fiction</dc:subject>
-		<dc:subject id="subject-2">Sea stories</dc:subject>
-		<dc:subject id="subject-3">Psychological fiction</dc:subject>
-		<dc:subject id="subject-4">Ship captains--Fiction</dc:subject>
-		<dc:subject id="subject-5">Adventure stories</dc:subject>
-		<dc:subject id="subject-6">Mentally ill--Fiction</dc:subject>
-		<dc:subject id="subject-7">Ahab, Captain (Fictitious character)--Fiction</dc:subject>
-		<dc:subject id="subject-8">Whales--Fiction</dc:subject>
-		<dc:subject id="subject-9">Whaling ships--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008113463</meta>
+		<dc:subject id="subject-2">Sea stories</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85119251</meta>
+		<dc:subject id="subject-3">Psychological fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85108438</meta>
+		<dc:subject id="subject-4">Ship captains--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008111148</meta>
+		<dc:subject id="subject-5">Adventure stories</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh85001072</meta>
+		<dc:subject id="subject-6">Mentally ill--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008107226</meta>
+		<dc:subject id="subject-7">Ahab, Captain (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2007100918</meta>
+		<dc:subject id="subject-8">Whales--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008113464</meta>
+		<dc:subject id="subject-9">Whaling ships--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2008113462</meta>
 		<meta property="schema:genre">Fiction</meta>
